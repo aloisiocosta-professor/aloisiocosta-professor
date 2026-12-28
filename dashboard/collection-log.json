@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-28T18:13:09+00:00",
+  "collected_at": "2026-12-28T18:17:01+00:00",
   "requests": [
     {
       "endpoint": "/users/aloisiocosta-professor/repos",
@@ -59,6 +59,14 @@
     },
     {
       "endpoint": "/repos/aloisiocosta-professor/aloisiocosta-professor/commits",
+      "status": 200
+    },
+    {
+      "endpoint": "/users/aloisiocosta-professor/events/public",
+      "status": 200
+    },
+    {
+      "endpoint": "/users/aloisiocosta-professor/events/public",
       "status": 200
     },
     {

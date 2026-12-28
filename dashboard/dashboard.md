@@ -1,42 +1,42 @@
 # Observabilidade pública do GitHub
 
-Coleta UTC: 2026-12-28T18:13:09+00:00
+Coleta UTC: 2026-12-28T18:17:01+00:00
 
 | Indicador | Valor |
 |---|---:|
 | Repositórios públicos | 1 |
 | Estrelas recebidas | 0 |
 | Forks recebidos | 0 |
-| Issues públicas abertas pelo titular | 1 |
-| Issues públicas fechadas do titular | 0 |
+| Issues públicas abertas pelo titular | 0 |
+| Issues públicas fechadas do titular | 1 |
 | PRs públicos abertos pelo titular | 0 |
-| PRs públicos integrados do titular | 0 |
+| PRs públicos integrados do titular | 2 |
 | PRs públicos revisados pelo titular | 0 |
 | Issues públicas comentadas pelo titular | 0 |
 | PRs públicos comentados pelo titular | 0 |
 | Projects públicos | 0 |
 | Projects públicos abertos | 0 |
 | Projects públicos encerrados | 0 |
-| Issues abertas nos repos próprios | 1 |
+| Issues abertas nos repos próprios | 0 |
 | PRs abertos nos repos próprios | 0 |
 | Milestones abertos | 0 |
 | Milestones fechados | 0 |
 | Releases públicas | 0 |
-| Workflows | 0 |
-| Commits do titular na branch padrão (30d) | 2 |
-| Execuções CI (30 dias) | 0 |
-| CI sucesso (30 dias) | 0 |
+| Workflows | 1 |
+| Commits do titular na branch padrão (30d) | 9 |
+| Execuções CI (30 dias) | 4 |
+| CI sucesso (30 dias) | 3 |
 | CI falha (30 dias) | 0 |
 | Pushes públicos observados | 0 |
 | Reviews públicas observadas | 0 |
-| Comentários em issues/PR observados | 0 |
+| Comentários em issues/PR observados | 55 |
 | Comentários de review observados | 0 |
 
 ## Repositórios
 
 | Repositório | Linguagem principal | Issues abertas | PRs abertos | Milestones abertos | Releases | CI 30d | Sucesso | Falha |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| [aloisiocosta-professor](https://github.com/aloisiocosta-professor/aloisiocosta-professor) | N/D | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [aloisiocosta-professor](https://github.com/aloisiocosta-professor/aloisiocosta-professor) | Python | 0 | 0 | 0 | 0 | 4 | 3 | 0 |
 
 ## Cobertura e interpretação
 
