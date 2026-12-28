@@ -1,0 +1,69 @@
+{
+  "collected_at": "2026-12-28T18:13:09+00:00",
+  "requests": [
+    {
+      "endpoint": "/users/aloisiocosta-professor/repos",
+      "status": 200
+    },
+    {
+      "endpoint": "/search/issues",
+      "status": 200
+    },
+    {
+      "endpoint": "/search/issues",
+      "status": 200
+    },
+    {
+      "endpoint": "/search/issues",
+      "status": 200
+    },
+    {
+      "endpoint": "/search/issues",
+      "status": 200
+    },
+    {
+      "endpoint": "/search/issues",
+      "status": 200
+    },
+    {
+      "endpoint": "/search/issues",
+      "status": 200
+    },
+    {
+      "endpoint": "/search/issues",
+      "status": 200
+    },
+    {
+      "endpoint": "/users/aloisiocosta-professor/projectsV2",
+      "status": 200
+    },
+    {
+      "endpoint": "/repos/aloisiocosta-professor/aloisiocosta-professor/issues",
+      "status": 200
+    },
+    {
+      "endpoint": "/repos/aloisiocosta-professor/aloisiocosta-professor/milestones",
+      "status": 200
+    },
+    {
+      "endpoint": "/repos/aloisiocosta-professor/aloisiocosta-professor/releases",
+      "status": 200
+    },
+    {
+      "endpoint": "/repos/aloisiocosta-professor/aloisiocosta-professor/actions/runs",
+      "status": 200
+    },
+    {
+      "endpoint": "/repos/aloisiocosta-professor/aloisiocosta-professor/actions/workflows",
+      "status": 200
+    },
+    {
+      "endpoint": "/repos/aloisiocosta-professor/aloisiocosta-professor/commits",
+      "status": 200
+    },
+    {
+      "endpoint": "/users/aloisiocosta-professor/events/public",
+      "status": 200
+    }
+  ]
+}
