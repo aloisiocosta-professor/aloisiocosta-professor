@@ -29,6 +29,14 @@ Os novos projetos serão apresentados com requisitos, código, documentação, t
 
 Em desenvolvimento. Trabalhos, artigos, cursos e demais atividades serão registrados com referências verificáveis à medida que estiverem disponíveis.
 
+## Painel de observabilidade do GitHub
+
+[![Indicadores públicos atualizados diariamente](https://raw.githubusercontent.com/aloisiocosta-professor/aloisiocosta-professor/dashboard-data/dashboard/dashboard.svg)](https://github.com/aloisiocosta-professor/aloisiocosta-professor/blob/dashboard-data/dashboard/dashboard.md)
+
+**Rastreabilidade:** [Relatório detalhado](https://github.com/aloisiocosta-professor/aloisiocosta-professor/blob/dashboard-data/dashboard/dashboard.md) · [Snapshot JSON](https://github.com/aloisiocosta-professor/aloisiocosta-professor/blob/dashboard-data/dashboard/snapshot.json) · [Histórico](https://github.com/aloisiocosta-professor/aloisiocosta-professor/commits/dashboard-data/dashboard) · [Log da coleta](https://github.com/aloisiocosta-professor/aloisiocosta-professor/blob/dashboard-data/dashboard/collection-log.json) · [GitHub Actions](https://github.com/aloisiocosta-professor/aloisiocosta-professor/actions) · [Projects](https://github.com/users/aloisiocosta-professor/projects) · [Metodologia](docs/dashboard.md)
+
+Coleta diária às 06h17 (horário de Brasília), por GitHub Actions. Somente indicadores públicos; N/D significa indisponível, não zero. Reviews e comentários da busca são contagens de itens distintos. Eventos públicos são uma amostra limitada. Atualizações automáticas pertencem ao bot, não representam trabalho humano.
+
 ---
 
 *Atualização: 28 de dezembro de 2026. Perfil acadêmico-profissional construído com assistência de IA e revisado pelo titular.*
