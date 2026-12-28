@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "user": "aloisiocosta-professor",
+  "collected_at": "2026-12-28T18:13:09+00:00",
+  "metrics": {
+    "Repositórios públicos": 1,
+    "Estrelas recebidas": 0,
+    "Forks recebidos": 0,
+    "Issues públicas abertas pelo titular": 1,
+    "Issues públicas fechadas do titular": 0,
+    "PRs públicos abertos pelo titular": 0,
+    "PRs públicos integrados do titular": 0,
+    "PRs públicos revisados pelo titular": 0,
+    "Issues públicas comentadas pelo titular": 0,
+    "PRs públicos comentados pelo titular": 0,
+    "Projects públicos": 0,
+    "Projects públicos abertos": 0,
+    "Projects públicos encerrados": 0,
+    "Issues abertas nos repos próprios": 1,
+    "PRs abertos nos repos próprios": 0,
+    "Milestones abertos": 0,
+    "Milestones fechados": 0,
+    "Releases públicas": 0,
+    "Workflows": 0,
+    "Commits do titular na branch padrão (30d)": 2,
+    "Execuções CI (30 dias)": 0,
+    "CI sucesso (30 dias)": 0,
+    "CI falha (30 dias)": 0,
+    "Pushes públicos observados": 0,
+    "Reviews públicas observadas": 0,
+    "Comentários em issues/PR observados": 0,
+    "Comentários de review observados": 0
+  },
+  "repositories": [
+    {
+      "repository": "aloisiocosta-professor",
+      "language": null,
+      "issues_open": 1,
+      "issues_closed": 0,
+      "prs_open": 0,
+      "milestones_open": 0,
+      "milestones_closed": 0,
+      "releases": 0,
+      "workflows": 0,
+      "default_branch_commits_30d": 2,
+      "ci_runs_30d": 0,
+      "ci_success_30d": 0,
+      "ci_failure_30d": 0
+    }
+  ],
+  "primary_languages": {},
+  "coverage": {
+    "event_window": "até 30 dias / até 300 eventos; atraso possível",
+    "observed_events": 42,
+    "pagination_max_pages": 10,
+    "unavailable": [],
+    "ci_window_start_utc_date": "2026-11-28",
+    "source": "GitHub REST API",
+    "api_version": "2026-03-10"
+  }
+}
