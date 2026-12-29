@@ -1,6 +1,6 @@
 # Observabilidade pública do GitHub
 
-Coleta UTC: 2026-12-28T18:17:01+00:00
+Coleta UTC: 2026-12-29T17:21:46+00:00
 
 | Indicador | Valor |
 |---|---:|
@@ -24,19 +24,19 @@ Coleta UTC: 2026-12-28T18:17:01+00:00
 | Releases públicas | 0 |
 | Workflows | 1 |
 | Commits do titular na branch padrão (30d) | 9 |
-| Execuções CI (30 dias) | 4 |
-| CI sucesso (30 dias) | 3 |
+| Execuções CI (30 dias) | 5 |
+| CI sucesso (30 dias) | 4 |
 | CI falha (30 dias) | 0 |
-| Pushes públicos observados | 0 |
+| Pushes públicos observados | 5 |
 | Reviews públicas observadas | 0 |
-| Comentários em issues/PR observados | 55 |
+| Comentários em issues/PR observados | 50 |
 | Comentários de review observados | 0 |
 
 ## Repositórios
 
 | Repositório | Linguagem principal | Issues abertas | PRs abertos | Milestones abertos | Releases | CI 30d | Sucesso | Falha |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| [aloisiocosta-professor](https://github.com/aloisiocosta-professor/aloisiocosta-professor) | Python | 0 | 0 | 0 | 0 | 4 | 3 | 0 |
+| [aloisiocosta-professor](https://github.com/aloisiocosta-professor/aloisiocosta-professor) | Python | 0 | 0 | 0 | 0 | 5 | 4 | 0 |
 
 ## Cobertura e interpretação
 

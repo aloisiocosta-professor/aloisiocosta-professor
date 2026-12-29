@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "user": "aloisiocosta-professor",
-  "collected_at": "2026-12-28T18:17:01+00:00",
+  "collected_at": "2026-12-29T17:21:46+00:00",
   "metrics": {
     "Repositórios públicos": 1,
     "Estrelas recebidas": 0,
@@ -23,12 +23,12 @@
     "Releases públicas": 0,
     "Workflows": 1,
     "Commits do titular na branch padrão (30d)": 9,
-    "Execuções CI (30 dias)": 4,
-    "CI sucesso (30 dias)": 3,
+    "Execuções CI (30 dias)": 5,
+    "CI sucesso (30 dias)": 4,
     "CI falha (30 dias)": 0,
-    "Pushes públicos observados": 0,
+    "Pushes públicos observados": 5,
     "Reviews públicas observadas": 0,
-    "Comentários em issues/PR observados": 55,
+    "Comentários em issues/PR observados": 50,
     "Comentários de review observados": 0
   },
   "repositories": [
@@ -43,8 +43,8 @@
       "releases": 0,
       "workflows": 1,
       "default_branch_commits_30d": 9,
-      "ci_runs_30d": 4,
-      "ci_success_30d": 3,
+      "ci_runs_30d": 5,
+      "ci_success_30d": 4,
       "ci_failure_30d": 0
     }
   ],
@@ -53,10 +53,10 @@
   },
   "coverage": {
     "event_window": "até 30 dias / até 300 eventos; atraso possível",
-    "observed_events": 186,
+    "observed_events": 164,
     "pagination_max_pages": 10,
     "unavailable": [],
-    "ci_window_start_utc_date": "2026-11-28",
+    "ci_window_start_utc_date": "2026-11-29",
     "source": "GitHub REST API",
     "api_version": "2026-03-10"
   }
