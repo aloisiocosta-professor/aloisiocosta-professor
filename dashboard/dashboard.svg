@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="660" height="964" viewBox="0 0 660 964" role="img" aria-label="Painel público GitHub">
 <rect width="100%" height="100%" rx="14" fill="#111827"/>
 <text x="24" y="36" fill="#f9fafb" font-family="sans-serif" font-size="22" font-weight="bold">Observabilidade GitHub</text>
-<text x="24" y="62" fill="#a5b4fc" font-family="sans-serif" font-size="14">2026-12-29T17:21:46 UTC · público · N/D = indisponível</text>
+<text x="24" y="62" fill="#a5b4fc" font-family="sans-serif" font-size="14">2026-12-30T17:05:46 UTC · público · N/D = indisponível</text>
 <rect x="12" y="71" width="636" height="30" rx="5" fill="#1f2937"/>
 <text x="24" y="91" fill="#e5e7eb" font-family="sans-serif" font-size="15">Repositórios públicos</text>
-<text x="632" y="91" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">1</text>
+<text x="632" y="91" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">3</text>
 <text x="24" y="123" fill="#e5e7eb" font-family="sans-serif" font-size="15">Estrelas recebidas</text>
 <text x="632" y="123" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">0</text>
 <rect x="12" y="135" width="636" height="30" rx="5" fill="#1f2937"/>
 <text x="24" y="155" fill="#e5e7eb" font-family="sans-serif" font-size="15">Forks recebidos</text>
 <text x="632" y="155" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">0</text>
 <text x="24" y="187" fill="#e5e7eb" font-family="sans-serif" font-size="15">Issues públicas abertas pelo titular</text>
-<text x="632" y="187" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">0</text>
+<text x="632" y="187" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">21</text>
 <rect x="12" y="199" width="636" height="30" rx="5" fill="#1f2937"/>
 <text x="24" y="219" fill="#e5e7eb" font-family="sans-serif" font-size="15">Issues públicas fechadas do titular</text>
 <text x="632" y="219" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">1</text>
 <text x="24" y="251" fill="#e5e7eb" font-family="sans-serif" font-size="15">PRs públicos abertos pelo titular</text>
-<text x="632" y="251" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">0</text>
+<text x="632" y="251" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">1</text>
 <rect x="12" y="263" width="636" height="30" rx="5" fill="#1f2937"/>
 <text x="24" y="283" fill="#e5e7eb" font-family="sans-serif" font-size="15">PRs públicos integrados do titular</text>
 <text x="632" y="283" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">2</text>
@@ -24,7 +24,7 @@
 <text x="632" y="315" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">0</text>
 <rect x="12" y="327" width="636" height="30" rx="5" fill="#1f2937"/>
 <text x="24" y="347" fill="#e5e7eb" font-family="sans-serif" font-size="15">Issues públicas comentadas pelo titular</text>
-<text x="632" y="347" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">0</text>
+<text x="632" y="347" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">1</text>
 <text x="24" y="379" fill="#e5e7eb" font-family="sans-serif" font-size="15">PRs públicos comentados pelo titular</text>
 <text x="632" y="379" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">0</text>
 <rect x="12" y="391" width="636" height="30" rx="5" fill="#1f2937"/>
@@ -36,12 +36,12 @@
 <text x="24" y="475" fill="#e5e7eb" font-family="sans-serif" font-size="15">Projects públicos encerrados</text>
 <text x="632" y="475" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">0</text>
 <text x="24" y="507" fill="#e5e7eb" font-family="sans-serif" font-size="15">Issues abertas nos repos próprios</text>
-<text x="632" y="507" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">0</text>
+<text x="632" y="507" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">21</text>
 <rect x="12" y="519" width="636" height="30" rx="5" fill="#1f2937"/>
 <text x="24" y="539" fill="#e5e7eb" font-family="sans-serif" font-size="15">PRs abertos nos repos próprios</text>
-<text x="632" y="539" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">0</text>
+<text x="632" y="539" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">1</text>
 <text x="24" y="571" fill="#e5e7eb" font-family="sans-serif" font-size="15">Milestones abertos</text>
-<text x="632" y="571" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">0</text>
+<text x="632" y="571" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">5</text>
 <rect x="12" y="583" width="636" height="30" rx="5" fill="#1f2937"/>
 <text x="24" y="603" fill="#e5e7eb" font-family="sans-serif" font-size="15">Milestones fechados</text>
 <text x="632" y="603" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">0</text>
@@ -49,24 +49,24 @@
 <text x="632" y="635" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">0</text>
 <rect x="12" y="647" width="636" height="30" rx="5" fill="#1f2937"/>
 <text x="24" y="667" fill="#e5e7eb" font-family="sans-serif" font-size="15">Workflows</text>
-<text x="632" y="667" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">1</text>
+<text x="632" y="667" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">4</text>
 <text x="24" y="699" fill="#e5e7eb" font-family="sans-serif" font-size="15">Commits do titular na branch padrão (30d)</text>
-<text x="632" y="699" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">9</text>
+<text x="632" y="699" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">12</text>
 <rect x="12" y="711" width="636" height="30" rx="5" fill="#1f2937"/>
 <text x="24" y="731" fill="#e5e7eb" font-family="sans-serif" font-size="15">Execuções CI (30 dias)</text>
-<text x="632" y="731" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">5</text>
+<text x="632" y="731" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">15</text>
 <text x="24" y="763" fill="#e5e7eb" font-family="sans-serif" font-size="15">CI sucesso (30 dias)</text>
-<text x="632" y="763" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">4</text>
+<text x="632" y="763" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">10</text>
 <rect x="12" y="775" width="636" height="30" rx="5" fill="#1f2937"/>
 <text x="24" y="795" fill="#e5e7eb" font-family="sans-serif" font-size="15">CI falha (30 dias)</text>
-<text x="632" y="795" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">0</text>
+<text x="632" y="795" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">4</text>
 <text x="24" y="827" fill="#e5e7eb" font-family="sans-serif" font-size="15">Pushes públicos observados</text>
-<text x="632" y="827" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">5</text>
+<text x="632" y="827" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">6</text>
 <rect x="12" y="839" width="636" height="30" rx="5" fill="#1f2937"/>
 <text x="24" y="859" fill="#e5e7eb" font-family="sans-serif" font-size="15">Reviews públicas observadas</text>
 <text x="632" y="859" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">0</text>
 <text x="24" y="891" fill="#e5e7eb" font-family="sans-serif" font-size="15">Comentários em issues/PR observados</text>
-<text x="632" y="891" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">50</text>
+<text x="632" y="891" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">48</text>
 <rect x="12" y="903" width="636" height="30" rx="5" fill="#1f2937"/>
 <text x="24" y="923" fill="#e5e7eb" font-family="sans-serif" font-size="15">Comentários de review observados</text>
 <text x="632" y="923" text-anchor="end" fill="#86efac" font-family="monospace" font-size="16" font-weight="bold">0</text>
