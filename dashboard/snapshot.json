@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
   "user": "aloisiocosta-professor",
-  "collected_at": "2026-12-30T17:05:46+00:00",
+  "collected_at": "2026-12-31T17:16:59+00:00",
   "metrics": {
     "Repositórios públicos": 3,
     "Estrelas recebidas": 0,
     "Forks recebidos": 0,
-    "Issues públicas abertas pelo titular": 21,
+    "Issues públicas abertas pelo titular": 22,
     "Issues públicas fechadas do titular": 1,
     "PRs públicos abertos pelo titular": 1,
     "PRs públicos integrados do titular": 2,
@@ -23,10 +23,10 @@
     "Releases públicas": 0,
     "Workflows": 4,
     "Commits do titular na branch padrão (30d)": 12,
-    "Execuções CI (30 dias)": 15,
-    "CI sucesso (30 dias)": 10,
+    "Execuções CI (30 dias)": 17,
+    "CI sucesso (30 dias)": 12,
     "CI falha (30 dias)": 4,
-    "Pushes públicos observados": 6,
+    "Pushes públicos observados": 7,
     "Reviews públicas observadas": 0,
     "Comentários em issues/PR observados": 48,
     "Comentários de review observados": 0
@@ -43,8 +43,8 @@
       "releases": 0,
       "workflows": 1,
       "default_branch_commits_30d": 9,
-      "ci_runs_30d": 6,
-      "ci_success_30d": 5,
+      "ci_runs_30d": 7,
+      "ci_success_30d": 6,
       "ci_failure_30d": 0
     },
     {
@@ -73,8 +73,8 @@
       "releases": 0,
       "workflows": 2,
       "default_branch_commits_30d": 2,
-      "ci_runs_30d": 3,
-      "ci_success_30d": 3,
+      "ci_runs_30d": 4,
+      "ci_success_30d": 4,
       "ci_failure_30d": 0
     }
   ],
@@ -83,10 +83,10 @@
   },
   "coverage": {
     "event_window": "até 30 dias / até 300 eventos; atraso possível",
-    "observed_events": 167,
+    "observed_events": 176,
     "pagination_max_pages": 10,
     "unavailable": [],
-    "ci_window_start_utc_date": "2026-11-30",
+    "ci_window_start_utc_date": "2026-12-01",
     "source": "GitHub REST API",
     "api_version": "2026-03-10"
   }

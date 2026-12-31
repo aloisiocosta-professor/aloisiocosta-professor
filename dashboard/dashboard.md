@@ -1,13 +1,13 @@
 # Observabilidade pública do GitHub
 
-Coleta UTC: 2026-12-30T17:05:46+00:00
+Coleta UTC: 2026-12-31T17:16:59+00:00
 
 | Indicador | Valor |
 |---|---:|
 | Repositórios públicos | 3 |
 | Estrelas recebidas | 0 |
 | Forks recebidos | 0 |
-| Issues públicas abertas pelo titular | 21 |
+| Issues públicas abertas pelo titular | 22 |
 | Issues públicas fechadas do titular | 1 |
 | PRs públicos abertos pelo titular | 1 |
 | PRs públicos integrados do titular | 2 |
@@ -24,10 +24,10 @@ Coleta UTC: 2026-12-30T17:05:46+00:00
 | Releases públicas | 0 |
 | Workflows | 4 |
 | Commits do titular na branch padrão (30d) | 12 |
-| Execuções CI (30 dias) | 15 |
-| CI sucesso (30 dias) | 10 |
+| Execuções CI (30 dias) | 17 |
+| CI sucesso (30 dias) | 12 |
 | CI falha (30 dias) | 4 |
-| Pushes públicos observados | 6 |
+| Pushes públicos observados | 7 |
 | Reviews públicas observadas | 0 |
 | Comentários em issues/PR observados | 48 |
 | Comentários de review observados | 0 |
@@ -36,9 +36,9 @@ Coleta UTC: 2026-12-30T17:05:46+00:00
 
 | Repositório | Linguagem principal | Issues abertas | PRs abertos | Milestones abertos | Releases | CI 30d | Sucesso | Falha |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| [aloisiocosta-professor](https://github.com/aloisiocosta-professor/aloisiocosta-professor) | Python | 0 | 0 | 0 | 0 | 6 | 5 | 0 |
+| [aloisiocosta-professor](https://github.com/aloisiocosta-professor/aloisiocosta-professor) | Python | 0 | 0 | 0 | 0 | 7 | 6 | 0 |
 | [esp32s3-gamepad-bridge](https://github.com/aloisiocosta-professor/esp32s3-gamepad-bridge) | N/D | 1 | 1 | 0 | 0 | 6 | 2 | 4 |
-| [wasm-compiler-asm](https://github.com/aloisiocosta-professor/wasm-compiler-asm) | N/D | 20 | 0 | 5 | 0 | 3 | 3 | 0 |
+| [wasm-compiler-asm](https://github.com/aloisiocosta-professor/wasm-compiler-asm) | N/D | 20 | 0 | 5 | 0 | 4 | 4 | 0 |
 
 ## Cobertura e interpretação
 
