@@ -1,44 +1,45 @@
 # Observabilidade pública do GitHub
 
-Coleta UTC: 2026-12-31T17:16:59+00:00
+Coleta UTC: 2027-01-01T17:32:00+00:00
 
 | Indicador | Valor |
 |---|---:|
-| Repositórios públicos | 3 |
+| Repositórios públicos | 4 |
 | Estrelas recebidas | 0 |
 | Forks recebidos | 0 |
-| Issues públicas abertas pelo titular | 22 |
-| Issues públicas fechadas do titular | 1 |
-| PRs públicos abertos pelo titular | 1 |
-| PRs públicos integrados do titular | 2 |
-| PRs públicos revisados pelo titular | 0 |
-| Issues públicas comentadas pelo titular | 1 |
-| PRs públicos comentados pelo titular | 0 |
-| Projects públicos | 0 |
-| Projects públicos abertos | 0 |
+| Issues públicas abertas pelo titular | 28 |
+| Issues públicas fechadas do titular | 2 |
+| PRs públicos abertos pelo titular | 2 |
+| PRs públicos integrados do titular | 12 |
+| PRs públicos revisados pelo titular | 1 |
+| Issues públicas comentadas pelo titular | 4 |
+| PRs públicos comentados pelo titular | 8 |
+| Projects públicos | 1 |
+| Projects públicos abertos | 1 |
 | Projects públicos encerrados | 0 |
-| Issues abertas nos repos próprios | 21 |
-| PRs abertos nos repos próprios | 1 |
+| Issues abertas nos repos próprios | 27 |
+| PRs abertos nos repos próprios | 2 |
 | Milestones abertos | 5 |
 | Milestones fechados | 0 |
 | Releases públicas | 0 |
-| Workflows | 4 |
-| Commits do titular na branch padrão (30d) | 12 |
-| Execuções CI (30 dias) | 17 |
-| CI sucesso (30 dias) | 12 |
-| CI falha (30 dias) | 4 |
-| Pushes públicos observados | 7 |
-| Reviews públicas observadas | 0 |
-| Comentários em issues/PR observados | 48 |
-| Comentários de review observados | 0 |
+| Workflows | 5 |
+| Commits do titular na branch padrão (30d) | 13 |
+| Execuções CI (30 dias) | 69 |
+| CI sucesso (30 dias) | 56 |
+| CI falha (30 dias) | 11 |
+| Pushes públicos observados | 8 |
+| Reviews públicas observadas | 1 |
+| Comentários em issues/PR observados | 64 |
+| Comentários de review observados | 1 |
 
 ## Repositórios
 
 | Repositório | Linguagem principal | Issues abertas | PRs abertos | Milestones abertos | Releases | CI 30d | Sucesso | Falha |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| [aloisiocosta-professor](https://github.com/aloisiocosta-professor/aloisiocosta-professor) | Python | 0 | 0 | 0 | 0 | 7 | 6 | 0 |
-| [esp32s3-gamepad-bridge](https://github.com/aloisiocosta-professor/esp32s3-gamepad-bridge) | N/D | 1 | 1 | 0 | 0 | 6 | 2 | 4 |
-| [wasm-compiler-asm](https://github.com/aloisiocosta-professor/wasm-compiler-asm) | N/D | 20 | 0 | 5 | 0 | 4 | 4 | 0 |
+| [aloisiocosta-professor](https://github.com/aloisiocosta-professor/aloisiocosta-professor) | Python | 1 | 0 | 0 | 0 | 10 | 9 | 0 |
+| [esp32s3-gamepad-bridge](https://github.com/aloisiocosta-professor/esp32s3-gamepad-bridge) | N/D | 2 | 2 | 0 | 0 | 6 | 2 | 4 |
+| [esptool-blood](https://github.com/aloisiocosta-professor/esptool-blood) | N/D | 4 | 0 | 0 | 0 | 45 | 38 | 6 |
+| [wasm-compiler-asm](https://github.com/aloisiocosta-professor/wasm-compiler-asm) | N/D | 20 | 0 | 5 | 0 | 8 | 7 | 1 |
 
 ## Cobertura e interpretação
 
