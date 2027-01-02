@@ -1,5 +1,5 @@
 {
-  "collected_at": "2027-01-01T17:32:00+00:00",
+  "collected_at": "2027-01-02T16:21:56+00:00",
   "requests": [
     {
       "endpoint": "/users/aloisiocosta-professor/repos",
@@ -95,6 +95,42 @@
     },
     {
       "endpoint": "/repos/aloisiocosta-professor/esptool-blood/releases",
+      "status": 200
+    },
+    {
+      "endpoint": "/repos/aloisiocosta-professor/esptool-blood/actions/runs",
+      "status": 200
+    },
+    {
+      "endpoint": "/repos/aloisiocosta-professor/esptool-blood/actions/runs",
+      "status": 200
+    },
+    {
+      "endpoint": "/repos/aloisiocosta-professor/esptool-blood/actions/runs",
+      "status": 200
+    },
+    {
+      "endpoint": "/repos/aloisiocosta-professor/esptool-blood/actions/runs",
+      "status": 200
+    },
+    {
+      "endpoint": "/repos/aloisiocosta-professor/esptool-blood/actions/runs",
+      "status": 200
+    },
+    {
+      "endpoint": "/repos/aloisiocosta-professor/esptool-blood/actions/runs",
+      "status": 200
+    },
+    {
+      "endpoint": "/repos/aloisiocosta-professor/esptool-blood/actions/runs",
+      "status": 200
+    },
+    {
+      "endpoint": "/repos/aloisiocosta-professor/esptool-blood/actions/runs",
+      "status": 200
+    },
+    {
+      "endpoint": "/repos/aloisiocosta-professor/esptool-blood/actions/runs",
       "status": 200
     },
     {

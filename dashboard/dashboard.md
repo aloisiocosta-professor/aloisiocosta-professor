@@ -1,45 +1,45 @@
 # Observabilidade pública do GitHub
 
-Coleta UTC: 2027-01-01T17:32:00+00:00
+Coleta UTC: 2027-01-02T16:21:56+00:00
 
 | Indicador | Valor |
 |---|---:|
 | Repositórios públicos | 4 |
 | Estrelas recebidas | 0 |
 | Forks recebidos | 0 |
-| Issues públicas abertas pelo titular | 28 |
+| Issues públicas abertas pelo titular | 44 |
 | Issues públicas fechadas do titular | 2 |
-| PRs públicos abertos pelo titular | 2 |
-| PRs públicos integrados do titular | 12 |
-| PRs públicos revisados pelo titular | 1 |
-| Issues públicas comentadas pelo titular | 4 |
-| PRs públicos comentados pelo titular | 8 |
+| PRs públicos abertos pelo titular | 5 |
+| PRs públicos integrados do titular | 51 |
+| PRs públicos revisados pelo titular | 5 |
+| Issues públicas comentadas pelo titular | 20 |
+| PRs públicos comentados pelo titular | 47 |
 | Projects públicos | 1 |
 | Projects públicos abertos | 1 |
 | Projects públicos encerrados | 0 |
-| Issues abertas nos repos próprios | 27 |
-| PRs abertos nos repos próprios | 2 |
+| Issues abertas nos repos próprios | 43 |
+| PRs abertos nos repos próprios | 5 |
 | Milestones abertos | 5 |
 | Milestones fechados | 0 |
 | Releases públicas | 0 |
-| Workflows | 5 |
+| Workflows | 28 |
 | Commits do titular na branch padrão (30d) | 13 |
-| Execuções CI (30 dias) | 69 |
-| CI sucesso (30 dias) | 56 |
-| CI falha (30 dias) | 11 |
-| Pushes públicos observados | 8 |
+| Execuções CI (30 dias) | N/D |
+| CI sucesso (30 dias) | N/D |
+| CI falha (30 dias) | N/D |
+| Pushes públicos observados | 55 |
 | Reviews públicas observadas | 1 |
-| Comentários em issues/PR observados | 64 |
+| Comentários em issues/PR observados | 174 |
 | Comentários de review observados | 1 |
 
 ## Repositórios
 
 | Repositório | Linguagem principal | Issues abertas | PRs abertos | Milestones abertos | Releases | CI 30d | Sucesso | Falha |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| [aloisiocosta-professor](https://github.com/aloisiocosta-professor/aloisiocosta-professor) | Python | 1 | 0 | 0 | 0 | 10 | 9 | 0 |
+| [aloisiocosta-professor](https://github.com/aloisiocosta-professor/aloisiocosta-professor) | Python | 1 | 0 | 0 | 0 | 11 | 10 | 0 |
 | [esp32s3-gamepad-bridge](https://github.com/aloisiocosta-professor/esp32s3-gamepad-bridge) | N/D | 2 | 2 | 0 | 0 | 6 | 2 | 4 |
-| [esptool-blood](https://github.com/aloisiocosta-professor/esptool-blood) | N/D | 4 | 0 | 0 | 0 | 45 | 38 | 6 |
-| [wasm-compiler-asm](https://github.com/aloisiocosta-professor/wasm-compiler-asm) | N/D | 20 | 0 | 5 | 0 | 8 | 7 | 1 |
+| [esptool-blood](https://github.com/aloisiocosta-professor/esptool-blood) | N/D | 20 | 3 | 0 | 0 | N/D | N/D | N/D |
+| [wasm-compiler-asm](https://github.com/aloisiocosta-professor/wasm-compiler-asm) | N/D | 20 | 0 | 5 | 0 | 9 | 8 | 1 |
 
 ## Cobertura e interpretação
 
